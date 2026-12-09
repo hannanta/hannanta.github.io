@@ -1,76 +1,119 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hannan Ahmed — Computer Science student at UW Tacoma and aspiring software developer. Projects in Java and Python, resume, and contact info.">
 
     <title>Hannan Ahmed | Computer Science Portfolio</title>
 
+    <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <!-- Navigation -->
     <header>
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Main navigation">
             <a href="#home" class="logo">♡ Hannan Ahmed</a>
 
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#resume">Resume</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="main">
 
-        <!-- Home Section -->
+        <!-- Home -->
         <section id="home" class="hero">
-            <p class="welcome">WELCOME TO MY PORTFOLIO ♡</p>
+            <div class="hero-card">
+                <img class="deco deco-hero-bow" src="images/stickers/bow-pink.png" alt="" aria-hidden="true">
+                <p class="welcome">WELCOME TO MY PORTFOLIO ♡</p>
 
-            <h1>Hi, I'm <span>Hannan Ahmed!</span></h1>
+                <h1>Hi, I'm <span>Hannan Ahmed!</span></h1>
 
-            <h2>Computer Science Student at UW Tacoma</h2>
+                <h2>Computer Science Student at UW Tacoma</h2>
 
-            <p>
-                I'm passionate about technology, problem-solving,
-                and creating meaningful things through code.
-                Welcome to my little corner of the internet!
-            </p>
+                <p>
+                    I'm an aspiring software developer who loves turning
+                    tricky problems into clean, working code. Right now I'm
+                    building my foundation in Java and Python, one project
+                    at a time. Welcome to my little corner of the internet!
+                </p>
 
-            <a href="#projects" class="button">Explore My Work ♡</a>
+                <div class="hero-buttons">
+                    <a href="#projects" class="button">Explore My Work ♡</a>
+                    <a href="Hannan-Ahmed-Resume.pdf" class="button button-outline" download>Download Resume ✿</a>
+                </div>
+
+                <p class="open-to">✿ Open to software development internships ✿</p>
+            </div>
         </section>
 
         <!-- About Me -->
         <section id="about" class="section">
+            <img class="deco deco-about-patch" src="images/stickers/strawberry-patch.png" alt="" aria-hidden="true">
+            <img class="deco deco-about-pixel" src="images/stickers/pixel-strawberry.png" alt="" aria-hidden="true">
             <h2>About Me <span>♡</span></h2>
 
-            <p>
-                I'm a Computer Science student at the University
-                of Washington Tacoma. I'm interested in software
-                development, programming, and exploring how
-                technology can solve real-world problems.
-            </p>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm a Computer Science undergraduate at the University
+                        of Washington Tacoma. What pulled me into CS is the moment
+                        a program finally runs the way you pictured it: the logic
+                        clicks, the tests pass, and something that was just an idea
+                        is now real.
+                    </p>
 
-            <p>
-                I'm continuously learning new skills, challenging
-                myself through coursework, and looking for
-                opportunities to grow as a future software developer.
-            </p>
+                    <p>
+                        Through my coursework I've built object-oriented Java
+                        applications, worked with inheritance and abstract classes,
+                        designed graphical user interfaces, and learned to back up
+                        my code with unit tests in JUnit. I'm also comfortable with
+                        Python and with HTML and CSS, which is how I made this site!
+                    </p>
+
+                    <p>
+                        Outside of class, I work as a sales associate, where I've
+                        learned how to stay calm under pressure, communicate clearly,
+                        and work as part of a team. I'm looking for a software
+                        development internship where I can bring that same energy,
+                        keep learning, and grow as a developer.
+                    </p>
+                </div>
+
+                <aside class="info-card" aria-label="Quick facts">
+                    <img class="deco deco-info-bow" src="images/stickers/bow-green.png" alt="" aria-hidden="true">
+                    <h3>Quick Facts ✿</h3>
+                    <ul>
+                        <li><strong>School:</strong> University of Washington Tacoma</li>
+                        <li><strong>Degree:</strong> B.A. in Computer Science</li>
+                        <li><strong>Graduating:</strong> 2028 (expected)</li>
+                        <li><strong>Focus:</strong> Software development</li>
+                        <li><strong>Looking for:</strong> SWE internships</li>
+                    </ul>
+                </aside>
+            </div>
         </section>
 
         <!-- Projects -->
         <section id="projects" class="section">
+            <img class="deco deco-garland" src="images/stickers/garland-stars.png" alt="" aria-hidden="true">
             <h2>My Projects <span>✿</span></h2>
 
             <p class="section-intro">
-                A collection of things I've been learning and building.
+                A collection of things I've built while learning. Each one
+                taught me something new about writing organized, testable code.
             </p>
 
             <div class="project-container">
@@ -78,34 +121,76 @@
                 <article class="project-card">
                     <h3>Road Rage</h3>
                     <p>
-                        A Java programming project involving vehicle
-                        behavior, map navigation, and graphical
-                        user interface development.
+                        A vehicle simulation where different kinds of vehicles
+                        move around a map, each following its own rules for
+                        how it drives and navigates. The simulation runs in a
+                        graphical user interface.
                     </p>
-                    <p class="technology">Java · IntelliJ IDEA · JUnit</p>
-                    <p class="project-status">Work in Progress ♡</p>
+                    <ul class="project-points">
+                        <li>Built each vehicle type using inheritance, so shared behavior lives in one place</li>
+                        <li>Worked with map navigation and GUI development</li>
+                        <li>Wrote JUnit tests to confirm each vehicle behaves as expected</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Java</span><span>Inheritance</span><span>GUI</span><span>JUnit</span>
+                    </div>
+                    <p class="project-status">Class Project ♡</p>
                 </article>
 
                 <article class="project-card">
                     <h3>UW Bookstore</h3>
                     <p>
-                        An object-oriented Java project involving
-                        items, orders, shopping carts, and
-                        unit testing.
+                        An object-oriented bookstore application that models
+                        store items, customer orders, and a shopping cart,
+                        with each piece designed as its own Java class.
                     </p>
-                    <p class="technology">Java · JUnit · OOP</p>
-                    <p class="project-status">Work in Progress ♡</p>
+                    <ul class="project-points">
+                        <li>Designed Java classes for items, orders, and the shopping cart</li>
+                        <li>Implemented the logic for adding items and building orders</li>
+                        <li>Used JUnit to test the program and verify expected behavior</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Java</span><span>OOP</span><span>JUnit</span>
+                    </div>
+                    <p class="project-status">Class Project ♡</p>
                 </article>
 
                 <article class="project-card">
                     <h3>Shape Factory</h3>
                     <p>
-                        A Java project exploring object-oriented
-                        programming through abstract classes,
-                        inheritance, and geometric shapes.
+                        A shape-based Java project for practicing core
+                        object-oriented design, built around a family of
+                        geometric shapes that share a common structure.
                     </p>
-                    <p class="technology">Java · IntelliJ IDEA · OOP</p>
-                    <p class="project-status">Work in Progress ♡</p>
+                    <ul class="project-points">
+                        <li>Used abstract classes and inheritance to organize the shape types</li>
+                        <li>Reviewed my code with testing and code quality tools</li>
+                        <li>Practiced writing clean, reusable class designs</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Java</span><span>Abstract Classes</span><span>OOP</span>
+                    </div>
+                    <p class="project-status">Class Project ♡</p>
+                </article>
+
+                <article class="project-card">
+                    <h3>This Portfolio!</h3>
+                    <p>
+                        The site you're looking at right now. I designed and
+                        coded it from scratch to show who I am as a developer
+                        and as a person, scrapbook stickers and all.
+                    </p>
+                    <ul class="project-points">
+                        <li>Built with plain HTML and CSS, with no templates</li>
+                        <li>Custom color palette, fonts, and decorations for my personal brand</li>
+                        <li>Responsive layout that works on phones, tablets, and desktops</li>
+                    </ul>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>GitHub Pages</span>
+                    </div>
+                    <p class="project-status">
+                        <a href="https://github.com/hannanta/hannanta.github.io" target="_blank" rel="noopener noreferrer">View the code on GitHub ♡</a>
+                    </p>
                 </article>
 
             </div>
@@ -113,88 +198,153 @@
 
         <!-- Skills -->
         <section id="skills" class="section">
+            <img class="deco deco-skills-matcha" src="images/stickers/matcha-cup.png" alt="" aria-hidden="true">
+            <img class="deco deco-skills-charm" src="images/stickers/strawberry-charm.png" alt="" aria-hidden="true">
             <h2>My Skills <span>♡</span></h2>
 
-            <div class="skills-container">
-                <span>Java</span>
-                <span>Python</span>
-                <span>Object-Oriented Programming</span>
-                <span>JUnit</span>
-                <span>Git & GitHub</span>
-                <span>IntelliJ IDEA</span>
-                <span>Problem Solving</span>
+            <p class="section-intro">
+                The languages, tools, and concepts I use in my projects and coursework.
+            </p>
+
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Languages</h3>
+                    <div class="skills-container">
+                        <span>Java</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Web Development</h3>
+                    <div class="skills-container">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Developer Tools</h3>
+                    <div class="skills-container">
+                        <span>IntelliJ IDEA</span>
+                        <span>jGRASP</span>
+                        <span>Git &amp; GitHub</span>
+                        <span>IDLE</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Concepts</h3>
+                    <div class="skills-container">
+                        <span>Object-Oriented Programming</span>
+                        <span>Inheritance</span>
+                        <span>GUI Development</span>
+                        <span>Unit Testing (JUnit)</span>
+                    </div>
+                </div>
+
+                <div class="skill-group skill-group-wide">
+                    <h3>People Skills</h3>
+                    <div class="skills-container">
+                        <span>Communication</span>
+                        <span>Teamwork</span>
+                        <span>Customer Service</span>
+                        <span>Problem Solving</span>
+                    </div>
+                </div>
             </div>
         </section>
 
         <!-- Experience -->
         <section id="experience" class="section">
+            <img class="deco deco-exp-clock" src="images/stickers/alarm-clock.png" alt="" aria-hidden="true">
+            <img class="deco deco-exp-jar" src="images/stickers/jam-jar.png" alt="" aria-hidden="true">
             <h2>Experience <span>✿</span></h2>
 
             <div class="experience-card">
                 <h3>Sales Associate</h3>
-                <p class="technology">Ross Stores</p>
+                <p class="company">Ross Dress for Less</p>
                 <p>
-                    Developing customer service, communication,
-                    teamwork, and problem-solving skills in a
-                    fast-paced retail environment.
+                    Working in a busy retail store has taught me a lot about
+                    staying organized, thinking on my feet, and helping people
+                    find what they need, which are skills I bring into every
+                    team project.
+                </p>
+                <ul class="project-points">
+                    <li>Assist customers with finding merchandise and answering product questions</li>
+                    <li>Operate cash registers and process transactions accurately</li>
+                    <li>Coordinate with team members to complete daily store operations</li>
+                    <li>Provide friendly customer service in a fast-paced environment</li>
+                </ul>
+            </div>
+
+            <div class="experience-card">
+                <h3>Education</h3>
+                <p class="company">University of Washington Tacoma</p>
+                <p>
+                    Bachelor of Arts in Computer Science, expected graduation 2028.
+                    My coursework covers object-oriented programming, software
+                    design, GUI development, and unit testing.
                 </p>
             </div>
         </section>
 
         <!-- Resume -->
         <section id="resume" class="section">
+            <img class="deco deco-bunting" src="images/stickers/bunting.png" alt="" aria-hidden="true">
             <h2>My Resume <span>♡</span></h2>
-            
+
             <p>
-                Interested in learning more about my experience
-                and technical skills?
+                Want the full picture? My resume covers my education,
+                technical skills, projects, and work experience on one page.
             </p>
 
-            <a href="Hannan%20Ahmed%20-%20RESUME.pdf"
-               class="button"
-               target="_blank"
-               rel="noopener noreferrer">
-                View My Resume ♡
-            </a>
-        </section>
-
+            <div class="hero-buttons">
+                <a href="Hannan-Ahmed-Resume.pdf" class="button" download>Download PDF ♡</a>
+                <a href="Hannan-Ahmed-Resume.pdf" class="button button-light" target="_blank" rel="noopener noreferrer">View in Browser ✿</a>
+            </div>
         </section>
 
         <!-- Contact -->
-        
-        </section>
         <section id="contact" class="section">
+            <img class="deco deco-contact-cookie" src="images/stickers/swirl-cookie.png" alt="" aria-hidden="true">
+            <img class="deco deco-contact-wreath" src="images/stickers/flower-wreath.png" alt="" aria-hidden="true">
             <h2>Let's Connect! <span>♡</span></h2>
 
-            <p>
-                I'm always open to connecting with others,
-                learning new things, and exploring opportunities
-                in computer science.
+            <p class="section-intro">
+                I'm always happy to meet new people, talk about tech, and hear
+                about internship opportunities. Reach out any time!
             </p>
 
-            <p>
-                GitHub:
-                <a href="https://github.com/hannanta" target="_blank">
-                    github.com/hannanta
+            <div class="contact-links">
+                <a class="contact-card" href="https://www.linkedin.com/in/hannan-ahmed-cs/" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-label">LinkedIn</span>
+                    <span>linkedin.com/in/hannan-ahmed-cs</span>
                 </a>
-            </p>
 
-            <p>
-                LinkedIn:
-                <a href="https://linkedin.com/in/hannan-ahmed-cs/"
-                   target="_blank">
-                    rel="noopener noreferrer">
-                    My LinkedIn Profile
+                <a class="contact-card" href="https://github.com/hannanta" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-label">GitHub</span>
+                    <span>github.com/hannanta</span>
                 </a>
-            </p>
 
-            <p>Email: hannan.ahmed1516@gmail.com</p>
+                <a class="contact-card" href="mailto:hannan.ahmed1516@gmail.com">
+                    <img class="deco deco-seal" src="images/stickers/wax-seal.png" alt="" aria-hidden="true">
+                    <span class="contact-label">Email</span>
+                    <span>hannan.ahmed1516@gmail.com</span>
+                </a>
+            </div>
         </section>
 
     </main>
 
     <!-- Footer -->
     <footer>
+        <p class="footer-links">
+            <a href="https://www.linkedin.com/in/hannan-ahmed-cs/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+            <a href="https://github.com/hannanta" target="_blank" rel="noopener noreferrer">GitHub</a> ·
+            <a href="Hannan-Ahmed-Resume.pdf" download>Resume</a> ·
+            <a href="#home">Back to top ↑</a>
+        </p>
         <p>Made with ♡ by Hannan Ahmed | 2026</p>
     </footer>
 
